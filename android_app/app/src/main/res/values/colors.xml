@@ -1,1 +1,6 @@
-<resources><color name="ic_bg">#FFFFFF</color></resources>
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_bg">#0B0B0F</color>
+    <color name="ink">#0B0B0F</color>
+    <color name="cobalt">#3B82F6</color>
+</resources>
